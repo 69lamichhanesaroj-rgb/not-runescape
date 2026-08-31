@@ -12,3 +12,18 @@ C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\refi
 C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\NotRunescape.pdb
 C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\NotRunescape.genruntimeconfig.cache
 C:\Users\kan\Education material\NotRunescape\NotRunescape\obj\Debug\net10.0\ref\NotRunescape.dll
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.exe
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.deps.json
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.runtimeconfig.json
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.dll
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\bin\Debug\net10.0\NotRunescape.pdb
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.GeneratedMSBuildEditorConfig.editorconfig
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.AssemblyInfoInputs.cache
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.AssemblyInfo.cs
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.csproj.CoreCompileInputs.cache
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.sourcelink.json
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.dll
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\refint\NotRunescape.dll
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.pdb
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\NotRunescape.genruntimeconfig.cache
+C:\S3 Sys Devlopment\not-runescape\NotRunescape\obj\Debug\net10.0\ref\NotRunescape.dll
