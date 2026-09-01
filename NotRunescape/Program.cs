@@ -33,14 +33,15 @@ while (true)
     }
     else if (input == "2")
     {
-        Console.WriteLine("\n--- Drop Log ---");
-        Console.WriteLine("Total Drops Logged: {bossLogs.Count}");
-        if (bossLogs.Count == 0) Console.WriteLine("No drops logged yet!");
-        for (int i = 0; i < bossLogs.Count; i++)
+        if (player.Inventory.ContainsKey("Lobster") && player.Inventory["Lobster"] > 0)
         {
-            var log = bossLogs[i];
-            string status = log.IsUnique ? "UNIQUE DROP!" : "Normal Drop";
-            Console.WriteLine($"#{i + 1}: {log.BossName} - Drop: {log.DropName} [{status}] ({log.Timestamp:HH:mm})");
+            player.Inventory["Lobster"]--;
+            player.CurrentHp = Math.Min(player.MaxHp, player.CurrentHp + 12);
+            Console.WriteLine($"\n You ate Lobster ! Restored HP to {player.CurrentHp}.");
+        }
+        else
+        {
+            Console.WriteLine("You don't have any Lobster in your inventory!");
         }
     }
     else if (input == "3")
